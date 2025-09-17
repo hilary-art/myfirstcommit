@@ -1,0 +1,18 @@
+
+.box h1{
+    color: red;
+    text-align: center;
+
+}
+.box p{
+    text-align: center;
+}
+.box{
+    padding: 10px;
+}
+.two{
+    padding-left:50px;
+}
+.three{
+    margin-top: 30px;
+}

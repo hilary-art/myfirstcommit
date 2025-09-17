@@ -1,0 +1,54 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: lightseagreen;
+    display: flex;
+    justify-content: center;
+}
+.cardcontainer{
+width: 350px;
+height: 500px;
+border-radius: 15px;
+border: 1px solid black;
+background-color: white;
+transition: all 0.3s ease;
+}
+.cardimage{
+   width: 100%; 
+   height: 200px;
+   object-fit: cover;
+   border-top-left-radius: 15px;
+   border-top-right-radius: 15px;
+}
+.cardbody{
+    padding: 10px;
+    
+}
+.cardtitle{
+    height: 75px;
+    padding: 10px;
+}
+.carddescription{
+    height: 140px;
+
+}
+.cardprice{
+height: 65px;
+color: rgb(0, 0, 0);
+padding: 10px;
+margin-top: 0%;
+border-radius: 10px;
+text-decoration: none;
+border: 2px solid black;
+
+}
+.cardcontainer:hover{
+    background-color: gold;
+    transform: translatex(-10px);
+}
+.cardprice:hover{
+    background-color: black;
+    color: white;
+}
+.cardimage:hover{
+    transform: scale(1.1);
+}
